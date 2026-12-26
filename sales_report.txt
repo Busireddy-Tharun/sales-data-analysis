@@ -1,0 +1,24 @@
+SALES DATA ANALYSIS REPORT
+==========================
+Total Sales: 6955.0
+Total Orders: 15
+Average Order Value: 463.67
+
+SALES BY PRODUCT
+Laptop: 3750.0
+Mouse: 460.0
+Keyboard: 315.0
+Monitor: 1080.0
+Desk: 750.0
+Chair: 600.0
+
+SALES BY REGION
+Berlin: 2560.0
+Hamburg: 2020.0
+Munich: 1425.0
+Frankfurt: 950.0
+
+MONTHLY SALES
+2026-01: 2345.0
+2026-02: 1910.0
+2026-03: 2700.0
